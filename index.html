@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Multiple Window 3D Scene</title>
+	<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+	<div class="console" id="control-console">
+		<button class="gear" id="gear" type="button" aria-label="Réglages" aria-expanded="false" aria-controls="panel">
+			<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+				<circle cx="12" cy="12" r="3"></circle>
+				<path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+			</svg>
+		</button>
+
+		<div class="panel" id="panel">
+			<div class="field">
+				<div class="field-label" id="shape-label">Forme</div>
+
+				<div class="segmented" id="shape-segments" role="group" aria-labelledby="shape-label"></div>
+			</div>
+			<div class="field">
+				<div class="field-label">Couleur</div>
+				<div class="color-row">
+					<span class="hex" id="tint-hex">#2BA8FF</span>
+					<input type="color" id="tint-picker" value="#2ba8ff" aria-label="Couleur de l'Objet" />
+				</div>
+			</div>
+			<div class="field">
+				<div class="field-label">Performance</div>
+
+				<span class="fps" id="fps-readout">mesure…</span>
+			</div>
+		</div>
+	</div>
+
+	<script type="importmap">
+	{
+		"imports": {
+			"three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+		}
+	}
+	</script>
+	<script type="module" src="js/main.js"></script>
+</body>
+</html>
